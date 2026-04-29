@@ -111,16 +111,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <p>OU</p>
             </div>
 
-            <div class="entrar">
-                <form action="">
+            <!-- <div class="entrar">
+                <form action="" method="post">
                     <label for="">
-                        <input type="email" placeholder="Entre com seu email" required class="input-login"><br>
+                        <input type="email" name="email" placeholder="Entre com seu email" required class="input-login"><br>
                     </label>
                     <label for="">
                         <input type="password" placeholder="Entre com sua senha" required class="input-login">
                     </label>
                 </form>
-            </div>
+            </div> -->
 
             <div class="recuperacao">
                 <p>Esqueceu sua senha?</p>
@@ -140,7 +140,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <?php endif; ?>
 
     <?php if ($ok): ?>
-        <p style="color: #27ae60; background: #eafff2; padding: 10px; border-radius: 5px; font-weight: bold;">
+        <p style="color: #126736; background: #eafff2; padding: 10px; border-radius: 5px; font-weight: bold;">
             Cadastro realizado com sucesso! <a href="../login/login.php">Faça login</a>
         </p>
     <?php endif; ?>
