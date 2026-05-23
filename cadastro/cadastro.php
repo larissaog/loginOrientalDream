@@ -79,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
     <header>
         <div class="saida">
-           <a href="../index.html"> <img src="../cadastro/saida.png" alt="" class="imgsaida"></a>
+           <a href="/orientaldream/index.php"> <img src="../cadastro/saida.png" alt="" class="imgsaida"></a>
         </div>
     </header>
 

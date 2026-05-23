@@ -24,8 +24,29 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['usuario_nome'] = $usuario['nome'];
 
                 // Redireciona para a página principal
-                header('Location: /orientaldream/index.php');
+            if (isset($_SESSION['redirect_after_login'])) {
+
+    $redirect = $_SESSION['redirect_after_login'];
+
+    unset($_SESSION['redirect_after_login']);
+
+    header("Location: $redirect");
+    exit;
+}
+if (isset($_SESSION['redirect_after_login'])) {
+
+    $redirect = $_SESSION['redirect_after_login'];
+
+    unset($_SESSION['redirect_after_login']);
+
+    header("Location: $redirect");
+
+    exit;
+}
+// isso existia
+ header('Location: /orientaldream/index.php');
 exit;
+// isso exitia
             } else {
                 $erro = "E-mail ou senha incorretos.";
             }
