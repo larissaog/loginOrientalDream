@@ -24,8 +24,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $_SESSION['usuario_nome'] = $usuario['nome'];
 
                 // Redireciona para a página principal
-                header('Location: ../index.html');
-                exit;
+                header('Location: /orientaldream/index.php');
+exit;
             } else {
                 $erro = "E-mail ou senha incorretos.";
             }
@@ -46,19 +46,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <link rel="shortcut icon" href="../img/loguinho.png" type="image/x-icon">
+    <link rel="shortcut icon" href="/img/loguinho.png" type="image/x-icon">
     <link rel="stylesheet" href="login.css">
 </head>
 <body>
     <header>
         <div class="saida">
-           <a href="../index.html"> <img src="../img/saida.png" alt="" class="imgsaida"></a>
+           <a href="/orientaldream/index.php"> <img src="../login/saida.png" alt="" class="imgsaida"></a>
         </div>
     </header>
+
     <section>
+        
             <div class="login">
                 <div class="img-logo">
-                    <img src="../img/logo.png" alt="" height="100px">
+                    <img src="../login/logo.png" alt="" height="100px">
                 </div>
                 <div class="textoprincipal">
                     <h2>Bem-vindo(a) a Oriental Dream</h2>
@@ -90,12 +92,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 <div class="redessociais">
                     <div class="google">
-                        <img src="../img/google.png" alt="">
+                        <img src="../login/google.png" alt="">
                         <p class="redes-title">Entrar com Google</p>
                     </div>
 
                      <div class="facebook">
-                        <img src="../img/facebook.png" alt="">
+                        <img src="../login/facebook.png" alt="">
                         <p class="redes-title">Entrar com Facebook</p>
                     </div>
                 </div>

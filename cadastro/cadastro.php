@@ -79,7 +79,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <body>
     <header>
         <div class="saida">
-           <a href="../index.html"> <img src="../img/saida.png" alt="" class="imgsaida"></a>
+           <a href="../index.html"> <img src="../cadastro/saida.png" alt="" class="imgsaida"></a>
         </div>
     </header>
 
@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="pai">
             <div class="filho">
                 <div class="img-logo">
-                    <img src="../img/logo.png" alt="" height="100px">
+                    <img src="../cadastro/logo.png" alt="" height="100px">
                 </div>
                 <div class="textoprincipal">
                     <h2>Bem-vindo(a) a Oriental Dream</h2>
@@ -97,12 +97,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 <div class="redessociais">
                     <div class="google">
-                        <img src="../img/google.png" alt="">
+                        <img src="../cadastro/google.png" alt="">
                         <p class="redes-title">Entrar com Google</p>
                     </div>
 
                      <div class="facebook">
-                        <img src="../img/facebook.png" alt="">
+                        <img src="../cadastro/facebook.png" alt="">
                         <p class="redes-title">Entrar com Facebook</p>
                     </div>
                 </div>
