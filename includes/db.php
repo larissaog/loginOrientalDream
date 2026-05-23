@@ -8,7 +8,7 @@ function db() {
             $user = 'root';
             $pass = '';
         } else {
-            $dsn = 'mysql:host=sql301.infinityfree.com;dbname=if0_41632609_userslar;charset=utf8mb4';
+            $dsn = 'mysql:host=sql301.infinityfree.com;dbname=if0_41632609_sistema_orientaldream;charset=utf8mb4';
             $user = 'if0_41632609';
             $pass = 'tPa9yE9WJQzS';
         }
